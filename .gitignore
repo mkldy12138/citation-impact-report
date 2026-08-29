@@ -1,0 +1,25 @@
+# 调研过程产生的中间文件与证据，不应入库（含真实姓名与未公开材料）
+*.xlsx
+*.csv
+*.pdf
+*.json
+*.doc
+*.docx
+pdfs/
+pdfs_*/
+output/
+scratchpad/
+citation-output/
+
+# 环境与凭据
+.env
+.env.*
+*.token
+credentials*
+secrets*
+
+# 系统
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
